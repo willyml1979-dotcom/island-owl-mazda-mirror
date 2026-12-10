@@ -1,32 +1,32 @@
 {
   "dealership": "Island Owl Mazda",
-  "generated_at": "2026-11-18T14:04:38",
-  "vehicle_count": 72,
+  "generated_at": "2026-12-09T23:41:25",
+  "vehicle_count": 79,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Jeep Cherokee 2016 for salein Campbell River",
-      "vin": "1C4PJMDS8GW225112",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/db0c37799edf.html",
+      "name": "Hyundai Accent 2017 for salein Campbell River",
+      "vin": "KMHCT5AE2HU330167",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/47537a588979.html",
       "condition": "used",
-      "price": 14995.0,
+      "price": 8997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-5 2019 for salein Campbell River",
-      "vin": "JM3KFBEY0K0582466",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/348f36eccca1.html",
+      "name": "Toyota Tacoma 2018 for salein Campbell River",
+      "vin": "5TFDZ5BN3JX034682",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/6cea67a1c61f.html",
       "condition": "used",
-      "price": 19875.0,
+      "price": 39748.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-5 2021 for salein Campbell River",
-      "vin": "JM3KFBCM7M0433345",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/1c5b58576be3.html",
+      "name": "Nissan Kicks 2019 for salein Campbell River",
+      "vin": "3N1CP5CU7KL540622",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/3676e80afc22.html",
       "condition": "used",
-      "price": 24999.0,
+      "price": 13945.0,
       "price_currency": "CAD"
     },
     {
@@ -42,15 +42,23 @@
       "vin": "3N1CP5CV6PL546508",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/4ce77a003527.html",
       "condition": "used",
-      "price": 17840.0,
+      "price": 18975.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-50 2024 for salein Campbell River",
-      "vin": "7MMVABDY6RN161595",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/b907e08b2d37.html",
+      "name": "Nissan Rogue 2023 for salein Campbell River",
+      "vin": "JN8BT3CB7PW203851",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/4fcee0492d84.html",
       "condition": "used",
-      "price": 32964.0,
+      "price": 26856.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 Classic 2024 for salein Campbell River",
+      "vin": "1C6RR7LG8RS189245",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/83dd433361d5.html",
+      "condition": "used",
+      "price": 42980.0,
       "price_currency": "CAD"
     },
     {
@@ -62,11 +70,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mazda CX-50 2025 for salein Campbell River",
+      "vin": "7MMVABDY0SN302375",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/65dd781b62ac.html",
+      "condition": "used",
+      "price": 39934.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-70 MHEV 2025 for salein Campbell River",
       "vin": "JM3KJDHD9S1122672",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/9b061e27d210.html",
       "condition": "used",
-      "price": 38274.0,
+      "price": 35687.0,
       "price_currency": "CAD"
     },
     {
@@ -98,23 +114,23 @@
       "vin": "1V2LR2CA7SC549665",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/d465fe3be702.html",
       "condition": "used",
-      "price": 43995.0,
+      "price": 38998.0,
       "price_currency": "CAD"
     },
     {
       "name": "Chevrolet Silverado 1500 2026 for salein Campbell River",
-      "vin": "2GCUKDEDXT1128298",
+      "vin": "2GCUKDED2T1127789",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/daf6e4708676.html",
       "condition": "used",
-      "price": 49878.0,
+      "price": 49877.0,
       "price_currency": "CAD"
     },
     {
       "name": "Chevrolet TrailBlazer 2026 for salein Campbell River",
-      "vin": "KL79MRSL2TB122078",
+      "vin": "KL79MRSL4TB114709",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/19049f9eacb5.html",
       "condition": "used",
-      "price": 27636.0,
+      "price": 27869.0,
       "price_currency": "CAD"
     },
     {
@@ -122,7 +138,7 @@
       "vin": "KL77LHE21TC084053",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/722727c5664a.html",
       "condition": "used",
-      "price": 25993.0,
+      "price": 24993.0,
       "price_currency": "CAD"
     },
     {
@@ -130,7 +146,7 @@
       "vin": "3FMCR9CN8TRE15971",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/3fd6b4ba8abd.html",
       "condition": "used",
-      "price": 35969.0,
+      "price": 34969.0,
       "price_currency": "CAD"
     },
     {
@@ -138,7 +154,7 @@
       "vin": "1FTFW3L89TKD86177",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/a491b481ca76.html",
       "condition": "used",
-      "price": 59785.0,
+      "price": 58785.0,
       "price_currency": "CAD"
     },
     {
@@ -151,43 +167,54 @@
     },
     {
       "name": "RAM 3500 2026 for salein Campbell River",
-      "vin": "3C63R3HL2TG222078",
+      "vin": "3C63R3HL2TG241987",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/d66246225602.html",
       "condition": "used",
-      "price": 69746.0,
+      "price": 69975.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Jeep Cherokee Limitedin Campbell River",
-      "vin": "1C4PJMDS8GW225112",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/e9588a3ae39b.html",
-      "year": 2016,
-      "make": "Jeep",
-      "model": "Cherokee",
+      "name": "2017 Hyundai Accent Lin Campbell River",
+      "vin": "KMHCT5AE2HU330167",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/2bbd285170f7.html",
+      "year": 2017,
+      "make": "Hyundai",
+      "model": "Accent",
       "condition": "used",
-      "price": 14995.0,
+      "price": 8997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Mazda CX-5 Signaturein Campbell River",
-      "vin": "JM3KFBEY0K0582466",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/e10940be684c.html",
+      "name": "2018 Toyota Tacoma Trd Sportin Campbell River",
+      "vin": "5TFDZ5BN3JX034682",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/81a03bec7046.html",
+      "year": 2018,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 39748.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Nissan Kicks SV - HEATED SEATS - CARPLAY - FUEL EFFICENTin Campbell River",
+      "vin": "3N1CP5CU7KL540622",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/8771fcb61f14.html",
       "year": 2019,
-      "make": "Mazda",
-      "model": "CX-5",
+      "make": "Nissan",
+      "model": "Kicks",
       "condition": "used",
-      "price": 19875.0,
+      "price": 13945.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Mazda CX-5 GSin Campbell River",
-      "vin": "JM3KFBCM7M0433345",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/7c9a2f3a123f.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-5",
+      "name": "2020 Mazda3 Sport GT - ALL WHEEL DRIVE - SUNROOF - RED INTERIORin Campbell River",
+      "vin": "JM1BPBMM2L1174342",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/6bb54023c426.html",
+      "year": 2020,
+      "make": "Mazda3",
+      "model": "Sport GT - ALL WHEEL DRIVE - SUNROOF - RED INTERIORin Campbell River",
       "condition": "used",
-      "price": 24999.0,
+      "price": 21781.0,
       "price_currency": "CAD"
     },
     {
@@ -213,47 +240,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Nissan Kicks SVin Campbell River",
+      "name": "2023 Mazda3 Sport Gt Turboin Campbell River",
+      "vin": "JM1BPBMY1P1603656",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/08083eb97a64.html",
+      "year": 2023,
+      "make": "Mazda3",
+      "model": "Sport Gt Turboin Campbell River",
+      "condition": "used",
+      "price": 26729.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Kicks SV - HEATED SEATS - REMOTE START - CARPLAYin Campbell River",
       "vin": "3N1CP5CV6PL546508",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/20adfbb066d1.html",
       "year": 2023,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 17840.0,
+      "price": 18975.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-50 GS-L - MOONROOF - BACK UP CAMERA - BLIND SPOT MONITORin Campbell River",
-      "vin": "7MMVABCM2RN233620",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/8eb8df1a5894.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-50",
+      "name": "2023 Nissan Rogue SL - POWER LIFTGATE - PANO SUNROOF - HEATED FRONT & REAR SEATSin Campbell River",
+      "vin": "JN8BT3CB7PW203851",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/c2c0d5b1cb44.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Rogue",
       "condition": "used",
-      "price": 34995.0,
+      "price": 26856.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-50 GTin Campbell River",
-      "vin": "7MMVABDM1RN171996",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/6a213f22b23b.html",
+      "name": "2024 Mazda3 Sport Sunain Campbell River",
+      "vin": "JM1BPBJY7R1700318",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/e9a68f37d831.html",
       "year": 2024,
-      "make": "Mazda",
-      "model": "CX-50",
+      "make": "Mazda3",
+      "model": "Sport Sunain Campbell River",
       "condition": "used",
-      "price": 37220.0,
+      "price": 29480.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-50 Gt Turboin Campbell River",
-      "vin": "7MMVABDY6RN161595",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/cdfff24277ec.html",
+      "name": "2024 RAM 1500 Classic Warlockin Campbell River",
+      "vin": "1C6RR7LG8RS189245",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/2285df3a6c7f.html",
       "year": 2024,
-      "make": "Mazda",
-      "model": "CX-50",
+      "make": "RAM",
+      "model": "1500 Classic",
       "condition": "used",
-      "price": 35781.0,
+      "price": 42980.0,
       "price_currency": "CAD"
     },
     {
@@ -268,7 +306,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-5 Signaturein Campbell River",
+      "name": "2025 Mazda CX-5 SIGNATURE - TURBO - FRONT & REAR PARK SENSORS - 360 CAM VIEWin Campbell River",
       "vin": "JM3KFBEYXS0790354",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/1dc357ffa5ac.html",
       "year": 2025,
@@ -279,36 +317,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-70 MHEV GTin Campbell River",
+      "name": "2025 Mazda CX-50 GT TURBO - APEX PACKAGE - 360° VIEW MONITOR - ROOF PLATFORMin Campbell River",
+      "vin": "7MMVABDY0SN302375",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/dd44b008d6d4.html",
+      "year": 2025,
+      "make": "Mazda",
+      "model": "CX-50",
+      "condition": "used",
+      "price": 39934.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mazda CX-70 MHEV GT - BOSE SPEAKERS - HEADS UP DISPLAY - POWER LIFTGATEin Campbell River",
       "vin": "JM3KJDHD9S1122672",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/b390749846b6.html",
       "year": 2025,
       "make": "Mazda",
       "model": "CX-70 MHEV",
       "condition": "used",
-      "price": 38274.0,
+      "price": 35687.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Kicks Play SV - EXCELLENT FUEL EFFICIENCY - CARPLAY - ADVANCED SAFETYin Campbell River",
-      "vin": "3N1CP5CV2SL475994",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/3ab45f178fa2.html",
+      "name": "2025 Nissan Kicks Play SVin Campbell River",
+      "vin": "3N1CP5CV6SL479689",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/529e5fd2a083.html",
       "year": 2025,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 20893.0,
+      "price": 19875.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Rogue Sin Campbell River",
-      "vin": "JN8BT3AB0SW166590",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/206a46a5c13f.html",
+      "name": "2025 Nissan Rogue Sv Moonroofin Campbell River",
+      "vin": "JN8BT3BB1SW166676",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/e422b01b99ac.html",
       "year": 2025,
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 24399.0,
+      "price": 26798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Rogue Sin Campbell River",
+      "vin": "JN8BT3AB5SW433299",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/b6ecb2282a30.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 27845.0,
       "price_currency": "CAD"
     },
     {
@@ -346,57 +406,57 @@
     },
     {
       "name": "2026 Chevrolet Silverado 1500 LTin Campbell River",
-      "vin": "2GCUKDEDXT1128298",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/6f06dbcc5dc7.html",
+      "vin": "2GCUKDED2T1127789",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/c8be3fd6c112.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 49878.0,
+      "price": 49877.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Chevrolet TrailBlazer LTin Campbell River",
-      "vin": "KL79MRSL2TB122078",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/d481b698d216.html",
+      "vin": "KL79MRSL4TB114709",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/b258087092fe.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Trailblazer",
       "condition": "used",
-      "price": 27636.0,
+      "price": 27869.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Trax LTin Campbell River",
+      "name": "2026 Chevrolet Trax LT - CHEVY SAFETY ASSIST - HEATED STEERING - BACKUP CAMin Campbell River",
       "vin": "KL77LHE21TC084053",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/c7f593d93aa5.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "used",
-      "price": 25993.0,
+      "price": 24993.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Bronco Sport Outer Banksin Campbell River",
+      "name": "2026 Ford Bronco Sport OUTER BANKS - GOAT MODE - HEATED SEATS & STEERING - WIRELESS CARPLAYin Campbell River",
       "vin": "3FMCR9CN8TRE15971",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/f56b5cf45f5c.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "used",
-      "price": 35969.0,
+      "price": 34969.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-150 XLTin Campbell River",
+      "name": "2026 Ford F-150 XLT - 3.5L ECOBOOST - 6 SEATS - AUTONOMOUS BRAKINGin Campbell River",
       "vin": "1FTFW3L89TKD86177",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/7ceec13f97d2.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 59785.0,
+      "price": 58785.0,
       "price_currency": "CAD"
     },
     {
@@ -730,14 +790,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 3500 Big Hornin Campbell River",
-      "vin": "3C63R3HL2TG222078",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/0b2f95d952ae.html",
+      "name": "2026 RAM 3500 BIG HORN - 6.7L HIGH-OUTPUT CUMMINS - MASSIVE TOW CAPACITY - LONG BOXin Campbell River",
+      "vin": "3C63R3HL2TG241987",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/aafcca20e055.html",
       "year": 2026,
       "make": "RAM",
       "model": "3500",
       "condition": "used",
-      "price": 69746.0,
+      "price": 69975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 3500 BIG HORN - LONG BOX - 6.7L CUMMINS HIGH OUTPUT - TOW MIRRORSin Campbell River",
+      "vin": "3C63R3HL2TG222095",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/e6a59d1eb57e.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "used",
+      "price": 69975.0,
       "price_currency": "CAD"
     }
   ]
