@@ -1,6 +1,6 @@
 {
   "dealership": "Island Owl Mazda",
-  "generated_at": "2026-12-09T23:41:25",
+  "generated_at": "2026-12-10T00:33:13",
   "vehicle_count": 79,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -394,17 +394,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 CX-5 GS - AWD - SAFETY SUITE - HEADS UP DISPLAYin Campbell River",
-      "vin": "JM3KMBHA6T0142578",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/15af6bd38e21.html",
-      "year": 2026,
-      "make": "CX-5",
-      "model": "GS - AWD - SAFETY SUITE - HEADS UP DISPLAYin Campbell River",
-      "condition": "new",
-      "price": 40395.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Silverado 1500 LTin Campbell River",
       "vin": "2GCUKDED2T1127789",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/c8be3fd6c112.html",
@@ -460,17 +449,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mazda CX-30 GX - LANE ASSIST - AWD - HEATED SEATSin Campbell River",
-      "vin": "3MVDMBBL6TM226827",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/fe21b0151d3d.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 30595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Mazda CX-30 GXin Campbell River",
       "vin": "3MVDMBBL3TM223786",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/d414977c5c42.html",
@@ -479,6 +457,39 @@
       "model": "CX-30",
       "condition": "new",
       "price": 31095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 GSin Campbell River",
+      "vin": "3MVDMBCL2TM248094",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/cacbb0d4ecd3.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 36245.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 GTin Campbell River",
+      "vin": "3MVDMBDL7TM249742",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/91d36bd0edf8.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 40045.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 GXin Campbell River",
+      "vin": "3MVDMBBL6TM248732",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/9174704c5a9d.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 31145.0,
       "price_currency": "CAD"
     },
     {
@@ -526,28 +537,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mazda CX-5 GS - HEADS UP DISPLAY - KEYLESS ENTRY - POWER LIFTGATEin Campbell River",
-      "vin": "JM3KMBHA8T0194360",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/f78bbe7537c2.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 39995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-5 GS - HEADS UP DISPLAY - AWD - PARK SENORSin Campbell River",
-      "vin": "JM3KMBHA9T0193850",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/fa589b36f1c7.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 40295.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Mazda CX-5 GX - AWD - BACK UP CAM - HEATED SEATSin Campbell River",
       "vin": "JM3KMAHA5T0189580",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/eaec2067aff4.html",
@@ -570,17 +559,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mazda CX-5 GT - AMBIENT LIGHTING - HEATED & VENTILATED SEATS - WIRELESS CARPLAYin Campbell River",
-      "vin": "JM3KMCHA8T0208201",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/d3d9a618bf7d.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "new",
-      "price": 43395.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Mazda CX-70 MHEV GS-L - KEYLESS ENTRY - SUNROOF - HEATED SEATS & STEERINGin Campbell River",
       "vin": "JM3KJCHDXT1210979",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/ca0fe8f72147.html",
@@ -588,7 +566,7 @@
       "make": "Mazda",
       "model": "CX-70 MHEV",
       "condition": "new",
-      "price": 49445.0,
+      "price": 49945.0,
       "price_currency": "CAD"
     },
     {
@@ -599,7 +577,7 @@
       "make": "Mazda",
       "model": "CX-70 MHEV",
       "condition": "new",
-      "price": 54045.0,
+      "price": 54545.0,
       "price_currency": "CAD"
     },
     {
@@ -610,7 +588,7 @@
       "make": "Mazda",
       "model": "CX-70 MHEV",
       "condition": "new",
-      "price": 57995.0,
+      "price": 58495.0,
       "price_currency": "CAD"
     },
     {
@@ -621,7 +599,7 @@
       "make": "Mazda",
       "model": "CX-70 MHEV",
       "condition": "new",
-      "price": 53645.0,
+      "price": 54145.0,
       "price_currency": "CAD"
     },
     {
@@ -632,7 +610,7 @@
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "new",
-      "price": 63695.0,
+      "price": 64195.0,
       "price_currency": "CAD"
     },
     {
@@ -643,7 +621,7 @@
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "new",
-      "price": 55395.0,
+      "price": 55895.0,
       "price_currency": "CAD"
     },
     {
@@ -665,7 +643,7 @@
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "new",
-      "price": 50795.0,
+      "price": 51295.0,
       "price_currency": "CAD"
     },
     {
@@ -698,7 +676,7 @@
       "make": "Mazda3",
       "model": "GX - HEATED SEATS - BACK UP CAM - BLIND SPOT MONITORin Campbell River",
       "condition": "new",
-      "price": 26745.0,
+      "price": 26995.0,
       "price_currency": "CAD"
     },
     {
@@ -753,7 +731,7 @@
       "make": "Mazda3",
       "model": "Sport GS-L - WIRELESS CHARGER - HEATED SEATS & STEERING - SUNROOFin Campbell River",
       "condition": "new",
-      "price": 31995.0,
+      "price": 32245.0,
       "price_currency": "CAD"
     },
     {
@@ -764,7 +742,7 @@
       "make": "Mazda3",
       "model": "Sport GX - HEATED SEATS - CARPLAY - BACK UP CAMERAin Campbell River",
       "condition": "new",
-      "price": 27195.0,
+      "price": 27445.0,
       "price_currency": "CAD"
     },
     {
@@ -775,7 +753,7 @@
       "make": "Mazda3",
       "model": "Sport GXin Campbell River",
       "condition": "new",
-      "price": 27595.0,
+      "price": 27845.0,
       "price_currency": "CAD"
     },
     {
@@ -809,6 +787,28 @@
       "model": "3500",
       "condition": "used",
       "price": 69975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda CX-5 GSin Campbell River",
+      "vin": "JM3KMBHA7V0252610",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/109dc0028aa3.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 41695.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda CX-5 GT PREMIUM - PANO ROOF - 360 CAMERA - GOOGLE BUILT-INin Campbell River",
+      "vin": "JM3KMDHA9V0258226",
+      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/new/bc848359ba7d.html",
+      "year": 2027,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "new",
+      "price": 49445.0,
       "price_currency": "CAD"
     }
   ]
