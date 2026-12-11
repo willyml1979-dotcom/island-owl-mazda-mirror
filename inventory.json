@@ -1,7 +1,7 @@
 {
   "dealership": "Island Owl Mazda",
-  "generated_at": "2026-12-10T00:33:13",
-  "vehicle_count": 79,
+  "generated_at": "2026-12-10T23:21:22",
+  "vehicle_count": 73,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -34,15 +34,7 @@
       "vin": "4S4WMAHDXN3454818",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/f2b9b9aa34fc.html",
       "condition": "used",
-      "price": 31782.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Nissan Kicks 2023 for salein Campbell River",
-      "vin": "3N1CP5CV6PL546508",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/4ce77a003527.html",
-      "condition": "used",
-      "price": 18975.0,
+      "price": 29984.0,
       "price_currency": "CAD"
     },
     {
@@ -66,39 +58,23 @@
       "vin": "JM3KFBCL5S0706285",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/437d706c2a02.html",
       "condition": "used",
-      "price": 31978.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda CX-50 2025 for salein Campbell River",
-      "vin": "7MMVABDY0SN302375",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/65dd781b62ac.html",
-      "condition": "used",
-      "price": 39934.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda CX-70 MHEV 2025 for salein Campbell River",
-      "vin": "JM3KJDHD9S1122672",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/9b061e27d210.html",
-      "condition": "used",
-      "price": 35687.0,
+      "price": 29930.0,
       "price_currency": "CAD"
     },
     {
       "name": "Nissan Kicks Play 2025 for salein Campbell River",
-      "vin": "3N1CP5CV2SL475994",
+      "vin": "3N1CP5CV6SL479689",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/dfa6c6fa2424.html",
       "condition": "used",
-      "price": 20893.0,
+      "price": 23998.0,
       "price_currency": "CAD"
     },
     {
       "name": "Nissan Rogue 2025 for salein Campbell River",
-      "vin": "JN8BT3AB0SW166590",
+      "vin": "JN8BT3AB5SW433299",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/86b08bb7c82d.html",
       "condition": "used",
-      "price": 24399.0,
+      "price": 25785.0,
       "price_currency": "CAD"
     },
     {
@@ -106,7 +82,7 @@
       "vin": "JTMGB3FV1SD282738",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/ceb94a178cc8.html",
       "condition": "used",
-      "price": 51967.0,
+      "price": 49967.0,
       "price_currency": "CAD"
     },
     {
@@ -162,7 +138,7 @@
       "vin": "3N8AP6CB1TL332282",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/0efa20afb207.html",
       "condition": "used",
-      "price": 27995.0,
+      "price": 25995.0,
       "price_currency": "CAD"
     },
     {
@@ -225,18 +201,18 @@
       "make": "Subaru",
       "model": "Ascent",
       "condition": "used",
-      "price": 31782.0,
+      "price": 29984.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda3 Sport Gt Turboin Campbell River",
+      "name": "2023 Mazda3 Sport GT W/ TURBO - ALL WHEEL DRIVE - RED INTERIOR - 360 BACKUP CAMin Campbell River",
       "vin": "JM1BPBMY0P1621176",
       "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/c3c6594474d8.html",
       "year": 2023,
       "make": "Mazda3",
-      "model": "Sport Gt Turboin Campbell River",
+      "model": "Sport GT W/ TURBO - ALL WHEEL DRIVE - RED INTERIOR - 360 BACKUP CAMin Campbell River",
       "condition": "used",
-      "price": 26516.0,
+      "price": 24922.0,
       "price_currency": "CAD"
     },
     {
@@ -248,17 +224,6 @@
       "model": "Sport Gt Turboin Campbell River",
       "condition": "used",
       "price": 26729.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Kicks SV - HEATED SEATS - REMOTE START - CARPLAYin Campbell River",
-      "vin": "3N1CP5CV6PL546508",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/20adfbb066d1.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 18975.0,
       "price_currency": "CAD"
     },
     {
@@ -302,7 +267,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 31978.0,
+      "price": 29930.0,
       "price_currency": "CAD"
     },
     {
@@ -314,28 +279,6 @@
       "model": "CX-5",
       "condition": "used",
       "price": 40452.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-50 GT TURBO - APEX PACKAGE - 360° VIEW MONITOR - ROOF PLATFORMin Campbell River",
-      "vin": "7MMVABDY0SN302375",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/dd44b008d6d4.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-50",
-      "condition": "used",
-      "price": 39934.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-70 MHEV GT - BOSE SPEAKERS - HEADS UP DISPLAY - POWER LIFTGATEin Campbell River",
-      "vin": "JM3KJDHD9S1122672",
-      "url": "https://willyml1979-dotcom.github.io/island-owl-mazda-mirror/used/b390749846b6.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-70 MHEV",
-      "condition": "used",
-      "price": 35687.0,
       "price_currency": "CAD"
     },
     {
@@ -379,7 +322,7 @@
       "make": "Toyota",
       "model": "RAV4 Plug-In Hybrid",
       "condition": "used",
-      "price": 51967.0,
+      "price": 49967.0,
       "price_currency": "CAD"
     },
     {
@@ -390,7 +333,7 @@
       "make": "Volkswagen",
       "model": "Atlas",
       "condition": "used",
-      "price": 43995.0,
+      "price": 37998.0,
       "price_currency": "CAD"
     },
     {
@@ -764,7 +707,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 27995.0,
+      "price": 25995.0,
       "price_currency": "CAD"
     },
     {
