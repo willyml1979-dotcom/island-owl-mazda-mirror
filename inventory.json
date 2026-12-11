@@ -1,6 +1,6 @@
 {
   "dealership": "Island Owl Mazda",
-  "generated_at": "2026-12-10T23:21:22",
+  "generated_at": "2026-12-10T23:34:50",
   "vehicle_count": 73,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -399,7 +399,7 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "new",
-      "price": 31095.0,
+      "price": 31345.0,
       "price_currency": "CAD"
     },
     {
@@ -575,7 +575,7 @@
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "new",
-      "price": 46395.0,
+      "price": 46895.0,
       "price_currency": "CAD"
     },
     {
@@ -597,7 +597,7 @@
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "new",
-      "price": 55395.0,
+      "price": 55895.0,
       "price_currency": "CAD"
     },
     {
@@ -608,7 +608,7 @@
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "new",
-      "price": 59345.0,
+      "price": 59845.0,
       "price_currency": "CAD"
     },
     {
@@ -630,7 +630,7 @@
       "make": "Mazda3",
       "model": "GSin Campbell River",
       "condition": "new",
-      "price": 31245.0,
+      "price": 31495.0,
       "price_currency": "CAD"
     },
     {
@@ -641,7 +641,7 @@
       "make": "Mazda3",
       "model": "GSin Campbell River",
       "condition": "new",
-      "price": 31645.0,
+      "price": 31895.0,
       "price_currency": "CAD"
     },
     {
@@ -652,7 +652,7 @@
       "make": "Mazda3",
       "model": "Gt Turboin Campbell River",
       "condition": "new",
-      "price": 39645.0,
+      "price": 39895.0,
       "price_currency": "CAD"
     },
     {
@@ -663,7 +663,7 @@
       "make": "Mazda3",
       "model": "Sport GS - HEATED STEERING - APPLE CARPLAY - ADAPTIVE CRUISEin Campbell River",
       "condition": "new",
-      "price": 29795.0,
+      "price": 30045.0,
       "price_currency": "CAD"
     },
     {
